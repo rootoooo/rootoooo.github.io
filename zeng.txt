@@ -169,4 +169,6 @@ VOD：https://www.yszzq.com/ziyuan/api
 
 hysteria2://1234567890@9.9.9.9:9?sni=www.bing.com&insecure=1&obfs=salamander&obfs-password=1234567890#Hysteria2
 
+vless://10503cf5-a9c4-4298-a728-692910689911@9.9.9.9:9:58226?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.amazon.com&fp=chrome&pbk=TE2FPpdKTWuuk5RxyReM8pdmQcGy9tGuSFaSw8yyJ04&sid=5871ed7002377b31&type=tcp#TW
+
 
