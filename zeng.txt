@@ -177,8 +177,4 @@ hysteria2://1234567890@9.9.9.9:9:49999?sni=www.bing.com&insecure=1&obfs=salamand
 
 vless://f9d92a9b-1863-4d80-b3a4-75952a2f0520@9.9.9.9:9:36418?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=g4FSOnM4TzEq2_U481I_PFXOf3xbIOQDYsJyWVGz9Ao&sid=8243ee0d83115b86&type=tcp#US
 
-hysteria2://1234567890@9.9.9.9:9:49999?sni=www.bing.com&insecure=1&obfs=salamander&obfs-password=1234567890#TW
-
-vless://10503cf5-a9c4-4298-a728-692910689911@9.9.9.9:9:58226?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.amazon.com&fp=chrome&pbk=TE2FPpdKTWuuk5RxyReM8pdmQcGy9tGuSFaSw8yyJ04&sid=5871ed7002377b31&type=tcp#TW
-
 
