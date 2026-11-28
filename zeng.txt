@@ -189,4 +189,6 @@ hysteria2://1234567890@9.9.9.9:9:49999?sni=www.bing.com&insecure=1&obfs=salamand
 
 vless://f9d92a9b-1863-4d80-b3a4-75952a2f0520@9.9.9.9:9:36418?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=g4FSOnM4TzEq2_U481I_PFXOf3xbIOQDYsJyWVGz9Ao&sid=8243ee0d83115b86&type=tcp#US
 
+vless://3c323765-5962-4053-9980-7f8962a40f16@junior-gospel-whatever-scripting.trycloudflare.com:443?encryption=none&security=tls&type=ws&sni=junior-gospel-whatever-scripting.trycloudflare.com&host=junior-gospel-whatever-scripting.trycloudflare.com&path=%2F05ada2e9033f8fa32527048538f4ff0a&alpn=http%2F1.1#TW
+
 
