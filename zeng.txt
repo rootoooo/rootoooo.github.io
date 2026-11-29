@@ -104,12 +104,6 @@ sudo s-hy2
 
 
 
-docker run -d --name iptv -p 8080:8080 -v iptv-data:/app/data -v /var/run/docker.sock:/var/run/docker.sock --restart unless-stopped rebeliptv/iptv:latest
-
-http://IP:8080
-
-
-
 wget https://raw.githubusercontent.com/mvscode/frps-onekey/master/install-frps.sh -O ./install-frps.sh
 chmod 700 ./install-frps.sh
 ./install-frps.sh install
