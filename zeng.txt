@@ -72,13 +72,13 @@ passwd
 
 sed -i 's/^#\?Port 22$/Port 5522/' /etc/ssh/sshd_config && systemctl restart sshd
 
+bash -c 'printf "nameserver 1.1.1.1\nnameserver 8.8.8.8\n" > /etc/resolv.conf'
+
 bash -c 'printf "nameserver 1.1.1.1\nnameserver 8.8.8.8\nnameserver 2606:4700:4700::1111\nnameserver 2001:4860:4860::8888\n" > /etc/resolv.conf'
 
 cat /etc/resolv.conf
 
 echo -e "net.ipv6.conf.all.disable_ipv6=1\nnet.ipv6.conf.default.disable_ipv6=1\nnet.ipv6.conf.lo.disable_ipv6=1" | sudo tee -a /etc/sysctl.conf && sudo sysctl -p
-
-
 
 apt update -y && apt install -y curl socat wget sudo
 
@@ -95,12 +95,6 @@ bash <(curl -Ls https://raw.githubusercontent.com/mhsanaei/3x-ui/master/install.
 curl -fsSL https://raw.githubusercontent.com/sindricn/s-hy2/main/quick-install.sh | sudo bash
 
 sudo s-hy2
-
-
-
-wget -N --no-check-certificate https://github.com/nbw-dev/scripts/raw/refs/heads/main/v2ray-reality/install.sh && chmod +x install.sh && ./install.sh
-
-wget -N --no-check-certificate https://github.com/nbw-dev/scripts/raw/refs/heads/main/v2ray-reality/uninstall.sh && chmod +x uninstall.sh && ./uninstall.sh
 
 
 
@@ -186,8 +180,6 @@ HongGuo：https://github.com/yangbin1322/hongguo-player/releases
 VOD：https://www.yszzq.com/ziyuan/api
 
 hysteria2://1234567890@9.9.9.9:9:49999?sni=www.bing.com&insecure=1&obfs=salamander&obfs-password=1234567890#US
-
-vless://f9d92a9b-1863-4d80-b3a4-75952a2f0520@9.9.9.9:9:36418?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=g4FSOnM4TzEq2_U481I_PFXOf3xbIOQDYsJyWVGz9Ao&sid=8243ee0d83115b86&type=tcp#US
 
 vless://3c323765-5962-4053-9980-7f8962a40f16@junior-gospel-whatever-scripting.trycloudflare.com:443?encryption=none&security=tls&type=ws&sni=junior-gospel-whatever-scripting.trycloudflare.com&host=junior-gospel-whatever-scripting.trycloudflare.com&path=%2F05ada2e9033f8fa32527048538f4ff0a&alpn=http%2F1.1#TW
 
