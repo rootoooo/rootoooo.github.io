@@ -106,10 +106,6 @@ docker run -d --name iptv -p 8080:8080 -v iptv-data:/app/data -v /var/run/docker
 
 http://IP:8080
 
-docker run -d --name iptv -p 1905:1905 -e muserId= -e mtoken= -e mport=1905 -e mrateType=4 --restart always akiralereal/iptv:latest
-
-http://IP:1905/admin
-
 
 
 wget https://raw.githubusercontent.com/mvscode/frps-onekey/master/install-frps.sh -O ./install-frps.sh
