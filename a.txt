@@ -1,4 +1,4 @@
-全网通,#genre#
+A,#genre#
 松视,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/s1t.flv
 香蕉,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/xjt.flv
 惊艳,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jyt.flv
