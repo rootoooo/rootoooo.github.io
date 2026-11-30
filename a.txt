@@ -1,7 +1,10 @@
 A,#genre#
 松视1台,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts
+松视1台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/s1t.flv
 松视2台,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/89.ts
 松视3台,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/90.ts
 惊艳,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
 惊艳（备1）,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts
+惊艳（备2）,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jyt.flv
 潘朵拉,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
+香蕉2,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/xjt.flv
