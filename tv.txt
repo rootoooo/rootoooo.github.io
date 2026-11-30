@@ -97,8 +97,11 @@ CCTV-13,https://10.fast.hidns.vip/163189/cctv13/
 凤凰资讯（备1）,http://cc.123.rr.kg/163189/fhzx
 凤凰资讯（备2）,http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
+凤凰香港（备1）,http://cc.123.rr.kg/163189/fhhk
+无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 TVB翡翠台,https://cdn3.indevs.in/stream/live/hlt/
-TVB翡翠台（备1）,https://cdn3.indevs.in/stream/live/hlt/
+TVB翡翠台（备1）,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+TVBPearl,http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 Wion,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
