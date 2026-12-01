@@ -114,25 +114,6 @@ cd web && docker compose down --rmi all
 
 
 
-serverAddr = "XXX"
-serverPort = XXX
-
-auth.method = "token"
-auth.token = "XXX"
-
-loginFailExit = false
-
-[log]
-level = "debug"
-disablePrintColor = true
-
-[[proxies]]
-name = "tcp-5244"
-type = "tcp"
-localIP = "127.0.0.1"
-localPort = 5244
-remotePort = XXX
-
 IPTV：https://github.haoss.eu.org/raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_lite.txt
 
 SyncNext：https://github.haoss.eu.org/raw.githubusercontent.com/qoli/syncnext-api/main/sourcesv3.json
