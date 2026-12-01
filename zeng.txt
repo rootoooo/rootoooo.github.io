@@ -163,6 +163,8 @@ Wifi：https://github.com/usamaiqb/network-scanner/releases
 
 USB-Camera：https://github.com/shlllshlll/USBCamera/releases
 
+PlainApp：https://github.com/plainhub/plain-app/releases
+
 linkandroid：https://github.com/modstart-lib/linkandroid/releases
 
 MaterialFiles：https://github.com/zhanghai/MaterialFiles/releases
