@@ -153,7 +153,7 @@ SyncNext：https://github.haoss.eu.org/raw.githubusercontent.com/qoli/syncnext-a
 
 TVbox-TV：https://github.haoss.eu.org/raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json
 
-TVbox：https://github.haoss.eu.org/raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/box.json
+TVbox：https://github.haoss.eu.org/raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/fun.json
 
 AVNC：https://github.com/gujjwal00/avnc/releases
 
