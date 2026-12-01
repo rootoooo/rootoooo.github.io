@@ -66,6 +66,8 @@ Windows+Shift+S    Win+R→shell:startup    powershell：irm https://get.activat
 
 MAC：Finder    Shift + Command + 3    Shift + Command + 4    Command + Shift + G    /Library/LaunchDaemons    /Library/LaunchAgents   /Users/mac/fsdownload/    ifconfig    curl icanhazip.com    defaults write com.apple.dock ResetLaunchPad -bool true; killall Dock
 
+https://lbapi9.com/api.php/provide/vod/
+
 https://91md.me/api.php/provide/vod/
 
 https://github.haoss.eu.org/raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/fun.json
