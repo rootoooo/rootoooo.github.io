@@ -72,8 +72,6 @@ https://91md.me/api.php/provide/vod/
 
 http://madouse.la/api.php/provide/vod/
 
-https://github.haoss.eu.org/raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/fun.json
-
 https://yfamilys.com
 
 https://hero-sms.com/cn
