@@ -74,6 +74,12 @@ http://madouse.la/api.php/provide/vod/
 
 https://github.haoss.eu.org/raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/fun.json
 
+https://yfamilys.com
+
+https://hero-sms.com/cn
+
+https://tonkiang.us
+
 
 
 sed -i 's/^#\?Port 22$/Port 5522/' /etc/ssh/sshd_config && systemctl restart sshd
