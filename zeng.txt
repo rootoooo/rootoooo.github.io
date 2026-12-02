@@ -82,6 +82,8 @@ https://tonkiang.us
 
 https://www.yszzq.com/ziyuan/api
 
+https://music.gdstudio.xyz
+
 
 
 sed -i 's/^#\?Port 22$/Port 5522/' /etc/ssh/sshd_config && systemctl restart sshd
