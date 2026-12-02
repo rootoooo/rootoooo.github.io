@@ -80,6 +80,8 @@ https://hero-sms.com/cn
 
 https://tonkiang.us
 
+https://www.yszzq.com/ziyuan/api
+
 
 
 sed -i 's/^#\?Port 22$/Port 5522/' /etc/ssh/sshd_config && systemctl restart sshd
@@ -156,9 +158,7 @@ V2rayN：https://github.com/2dust/v2rayN/releases
 
 NekoBox：https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
 
-HongGuo：https://github.com/yangbin1322/hongguo-player/releases
 
-VOD：https://www.yszzq.com/ziyuan/api
 
 hysteria2://1234567890@9.9.9.9:9:49999?sni=www.bing.com&insecure=1&obfs=salamander&obfs-password=1234567890#US
 
