@@ -164,6 +164,4 @@ NekoBox：https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
 
 hysteria2://ca4d369741a271753dc36acf28669409@9.9.9.9:443?sni=9.9.9.9&insecure=0&pinSHA256=aa6692d2a4555e0df3d53d2ca0d4f414f763038c4d0f30c1790c60ae19a4c800#US
 
-vless://YXV0bzoyMjU2ZGNiMS05NmExLTQxNzMtYWIyMC03NDgxZTJhZDY5MGNAc2VydmluZy1oYXZlLWRlYWxlci1hbGl2ZS50cnljbG91ZGZsYXJlLmNvbTo0NDM=?remarks=TW&tls=1&allowInsecure=0&peer=serving-have-dealer-alive.trycloudflare.com&obfs=websocket&obfsParam=serving-have-dealer-alive.trycloudflare.com&path=%2F3ddfc64a5392df2438f5a6dd76c3ccfe&alpn=http%2F1.1
-
 
