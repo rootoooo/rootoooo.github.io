@@ -162,9 +162,9 @@ V2rayN：https://github.com/2dust/v2rayN/releases
 
 NekoBox：https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
 
+hysteria2://4002ccbb419b712456e2fa7b341af8f0@154.9.30.73:443?sni=154.9.30.73&insecure=0&pinSHA256=906405169105b1f2a1e6ce750283cd256499dfd651b4a86c39eaeed131b20506#US
 
-
-hysteria2://1234567890@9.9.9.9:9:49999?sni=www.bing.com&insecure=1&obfs=salamander&obfs-password=1234567890#US
+vless://YXV0bzo5OWNhM2MxZC02MmY5LTQzMDQtODlhYy04ZjlhMGIwYjRiYTFAMTU0LjkuMzAuNzM6NDQz?remarks=US&tls=1&allowInsecure=0&peer=addons.mozilla.org&xtls=2&pbk=dENBrIQapylCwDfav3FJgN-eAR2I0AdhZJD-1mDGono&sid=30cc54ba&fp=chrome
 
 vless://3c323765-5962-4053-9980-7f8962a40f16@junior-gospel-whatever-scripting.trycloudflare.com:443?encryption=none&security=tls&type=ws&sni=junior-gospel-whatever-scripting.trycloudflare.com&host=junior-gospel-whatever-scripting.trycloudflare.com&path=%2F05ada2e9033f8fa32527048538f4ff0a&alpn=http%2F1.1#TW
 
