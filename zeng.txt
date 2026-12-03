@@ -74,13 +74,13 @@ http://madouse.la/api.php/provide/vod/
 
 https://api.changzhang.tv/api.php/provide/vod/
 
+https://www.yszzq.com/ziyuan/api
+
 https://yfamilys.com
 
 https://hero-sms.com/cn
 
 https://tonkiang.us
-
-https://www.yszzq.com/ziyuan/api
 
 https://music.gdstudio.xyz
 
