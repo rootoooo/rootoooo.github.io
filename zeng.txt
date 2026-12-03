@@ -110,6 +110,12 @@ bash <(curl -Ls https://raw.githubusercontent.com/mhsanaei/3x-ui/master/install.
 
 
 
+mkdir -p /opt/data/livetv && docker rm -f livetv 2>/dev/null; docker run -d --name livetv --restart=always -p 9000:9000 -v /opt/data/livetv:/root/data ghcr.io/qist/livetv:latest
+
+password
+
+
+
 wget https://raw.githubusercontent.com/mvscode/frps-onekey/master/install-frps.sh -O ./install-frps.sh
 chmod 700 ./install-frps.sh
 ./install-frps.sh install
