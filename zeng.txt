@@ -94,6 +94,10 @@ bash <(curl -sL https://raw.githubusercontent.com/adsorgcn/bbr-script/main/newbb
 
 
 
+apt autoremove --purge -y && apt clean && apt autoclean && dpkg -l | awk '/^rc/ {print $2}' | xargs -r apt purge -y && journalctl --rotate && journalctl --vacuum-time=7d
+
+
+
 apt update -y && apt install -y curl socat wget sudo
 
 
