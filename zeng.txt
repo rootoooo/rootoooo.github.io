@@ -66,13 +66,9 @@ Windows+Shift+S    Win+R→shell:startup    powershell：irm https://get.activat
 
 MAC：Finder    Shift + Command + 3    Shift + Command + 4    Command + Shift + G    /Library/LaunchDaemons    /Library/LaunchAgents   /Users/mac/fsdownload/    ifconfig    curl icanhazip.com    defaults write com.apple.dock ResetLaunchPad -bool true; killall Dock
 
-https://lbapi9.com/api.php/provide/vod/
 
-https://91md.me/api.php/provide/vod/
 
-http://madouse.la/api.php/provide/vod/
-
-https://api.changzhang.tv/api.php/provide/vod/
+https://github.com/hq450/fancyss_history_package
 
 https://www.yszzq.com/ziyuan/api
 
@@ -126,13 +122,9 @@ cd web && docker compose down --rmi all
 
 
 
-IPTV：https://github.haoss.eu.org/raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_lite.txt
-
 SyncNext：https://github.haoss.eu.org/raw.githubusercontent.com/qoli/syncnext-api/main/sourcesv3.json
 
 TVbox：https://github.haoss.eu.org/raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json
-
-AVNC：https://github.com/gujjwal00/avnc/releases
 
 Bibili TV：https://github.com/chinasoul/BT/releases
 
@@ -156,9 +148,13 @@ V2rayN：https://github.com/2dust/v2rayN/releases
 
 NekoBox：https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
 
+
+
 hysteria2://ca4d369741a271753dc36acf28669409@9.9.9.9:443?sni=9.9.9.9&insecure=0&pinSHA256=aa6692d2a4555e0df3d53d2ca0d4f414f763038c4d0f30c1790c60ae19a4c800#US
 
 hysteria2://9dcea943072d89b7549300a44ce2693a@9.9.9.9:443?sni=9.9.9.9&insecure=0&pinSHA256=d4318bd2ffc442924d62985ff0a37f36e89190990e6d15a1837d81f33023ce09#TW
+
+
 
 haoss.eu.org
 shehh.eu.org
@@ -173,3 +169,5 @@ alipay.com
 mi.com
 acck.io
 lightlayer.net
+
+
