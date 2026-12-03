@@ -156,6 +156,8 @@ MaterialFiles：https://github.com/zhanghai/MaterialFiles/releases
 
 Multi-Calculator：https://github.com/YangDai2003/Multi-Calculator-Android/releases
 
+Hongguo：https://github.com/Sxuan-Coder/open-apex-drama/releases
+
 V2rayN：https://github.com/2dust/v2rayN/releases
 
 NekoBox：https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
