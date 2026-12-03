@@ -66,7 +66,19 @@ Windows+Shift+S    Win+R→shell:startup    powershell：irm https://get.activat
 
 MAC：Finder    Shift + Command + 3    Shift + Command + 4    Command + Shift + G    /Library/LaunchDaemons    /Library/LaunchAgents   /Users/mac/fsdownload/    ifconfig    curl icanhazip.com    defaults write com.apple.dock ResetLaunchPad -bool true; killall Dock
 
-
+haoss.eu.org
+shehh.eu.org
+dbku.tv
+4kcz.com
+cz4k.com
+changzhang.tv
+hongguoduanju.com
+qq.com
+taobao.com
+alipay.com
+mi.com
+acck.io
+lightlayer.net
 
 https://github.com/hq450/fancyss_history_package
 
@@ -152,22 +164,6 @@ NekoBox：https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
 
 hysteria2://ca4d369741a271753dc36acf28669409@9.9.9.9:443?sni=9.9.9.9&insecure=0&pinSHA256=aa6692d2a4555e0df3d53d2ca0d4f414f763038c4d0f30c1790c60ae19a4c800#US
 
-hysteria2://9dcea943072d89b7549300a44ce2693a@9.9.9.9:443?sni=9.9.9.9&insecure=0&pinSHA256=d4318bd2ffc442924d62985ff0a37f36e89190990e6d15a1837d81f33023ce09#TW
-
-
-
-haoss.eu.org
-shehh.eu.org
-dbku.tv
-4kcz.com
-cz4k.com
-changzhang.tv
-hongguoduanju.com
-qq.com
-taobao.com
-alipay.com
-mi.com
-acck.io
-lightlayer.net
+vless://YXV0bzoyMjU2ZGNiMS05NmExLTQxNzMtYWIyMC03NDgxZTJhZDY5MGNAc2VydmluZy1oYXZlLWRlYWxlci1hbGl2ZS50cnljbG91ZGZsYXJlLmNvbTo0NDM=?remarks=TW&tls=1&allowInsecure=0&peer=serving-have-dealer-alive.trycloudflare.com&obfs=websocket&obfsParam=serving-have-dealer-alive.trycloudflare.com&path=%2F3ddfc64a5392df2438f5a6dd76c3ccfe&alpn=http%2F1.1
 
 
