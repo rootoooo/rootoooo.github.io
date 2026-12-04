@@ -98,11 +98,8 @@ CCTV-13,http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009
 无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 翡翠台4K,https://cdn3.indevs.in/stream/tvb/fct4k/
-星河台,https://cdn3.indevs.in/stream/live/tvbxh/
-中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 CTI,http://50.7.233.114:8278/ctinews/playlist.m3u8
 TVBS,http://50.7.233.114:8278/tvbs/playlist.m3u8
-SET,http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 Wion,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 ABC Australia,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
