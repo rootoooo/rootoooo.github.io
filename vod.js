@@ -120,7 +120,7 @@ const HTML_TEMPLATE = `
                                id="searchInput"
                                class="w-full bg-[#111] border border-[#333] text-white px-6 py-4 rounded-l-lg focus:outline-none focus:border-white transition-colors"
                                placeholder="搜索你喜欢的视频...">
-                        <button onclick="search()"
+                        <button onclick="search(1)"
                                 class="px-8 py-4 bg-white text-black font-medium rounded-r-lg hover:bg-gray-200 transition-colors">
                             搜索
                         </button>
@@ -131,6 +131,7 @@ const HTML_TEMPLATE = `
             <div id="resultsArea" class="w-full hidden">
                 <div id="results" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
                 </div>
+                <div id="pagination" class="mt-8 flex flex-wrap items-center justify-center gap-3"></div>
             </div>
         </div>
     </div>
@@ -171,6 +172,9 @@ const HTML_TEMPLATE = `
         let customApiUrl = localStorage.getItem('customApiUrl') || '';
         let currentEpisodes = [];
         let currentVodName = '';
+        let currentPage = 1;
+        let totalPages = 1;
+        let lastSearchQuery = '';
         let hlsInstance = null;
         let flvInstance = null;
 
@@ -193,7 +197,7 @@ const HTML_TEMPLATE = `
 
         async function testSiteAvailability(source) {
             try {
-                const response = await fetch('/api/search?wd=' + getApiParams(source));
+                const response = await fetch('/api/search?wd=&pg=1' + getApiParams(source));
                 const data = await response.json();
                 return data.code !== 400;
             } catch (error) {
@@ -206,6 +210,17 @@ const HTML_TEMPLATE = `
             statusEl.innerHTML = isAvailable
                 ? '<span class="text-green-500">●</span> 可用'
                 : '<span class="text-red-500">●</span> 不可用';
+        }
+
+        function resetSearchResults() {
+            currentPage = 1;
+            totalPages = 1;
+            lastSearchQuery = '';
+            document.getElementById('results').innerHTML = '';
+            document.getElementById('pagination').innerHTML = '';
+            document.getElementById('resultsArea').classList.add('hidden');
+            document.getElementById('searchArea').classList.add('flex-1');
+            document.getElementById('searchArea').classList.remove('mb-8');
         }
 
         document.getElementById('apiSource').addEventListener('change', async function(e) {
@@ -227,7 +242,7 @@ const HTML_TEMPLATE = `
 
             localStorage.setItem('currentApiSource', currentApiSource);
             document.getElementById('currentCode').textContent = currentApiSource;
-            document.getElementById('results').innerHTML = '';
+            resetSearchResults();
             document.getElementById('searchInput').value = '';
         });
 
@@ -302,17 +317,67 @@ const HTML_TEMPLATE = `
             img.src = createFallbackCoverDataUrl(title);
         }
 
-        async function search() {
+        function renderPagination(page, pageCount, total, itemCount) {
+            const paginationEl = document.getElementById('pagination');
+            if (!paginationEl) return;
+
+            const safePage = Math.max(1, Number(page) || 1);
+            const hasMoreFallback = itemCount >= 10 && (!pageCount || pageCount <= safePage);
+            const computedTotalPages = Math.max(1, Number(pageCount) || (hasMoreFallback ? safePage + 1 : safePage));
+
+            if (computedTotalPages <= 1 && safePage <= 1) {
+                paginationEl.innerHTML = '';
+                return;
+            }
+
+            const prevDisabled = safePage <= 1;
+            const nextDisabled = pageCount ? safePage >= computedTotalPages : itemCount === 0;
+            const totalText = total ? \` · 共 \${total} 条\` : '';
+
+            paginationEl.innerHTML = \`
+                <button type="button"
+                        \${prevDisabled ? 'disabled' : ''}
+                        onclick="goToPage(\${safePage - 1})"
+                        class="px-4 py-2 rounded-lg border text-sm transition-colors \${prevDisabled ? 'bg-[#111] border-[#222] text-gray-600 cursor-not-allowed' : 'bg-[#18181b] hover:bg-[#27272a] border-[#333] hover:border-white text-white'}">
+                    上一页
+                </button>
+                <span class="px-4 py-2 text-sm text-gray-300 bg-[#111] border border-[#262626] rounded-lg">
+                    第 \${safePage} / \${computedTotalPages} 页\${totalText}
+                </span>
+                <button type="button"
+                        \${nextDisabled ? 'disabled' : ''}
+                        onclick="goToPage(\${safePage + 1})"
+                        class="px-4 py-2 rounded-lg border text-sm transition-colors \${nextDisabled ? 'bg-[#111] border-[#222] text-gray-600 cursor-not-allowed' : 'bg-[#18181b] hover:bg-[#27272a] border-[#333] hover:border-white text-white'}">
+                    下一页
+                </button>
+            \`;
+        }
+
+        function goToPage(targetPage) {
+            if (targetPage < 1) return;
+            search(targetPage, true);
+        }
+
+        async function search(page = 1, scrollTop = false) {
             showLoading();
-            const query = document.getElementById('searchInput').value.trim();
+            const inputEl = document.getElementById('searchInput');
+            const query = page === 1 ? inputEl.value.trim() : (lastSearchQuery || inputEl.value.trim());
+            const targetPage = Math.max(1, parseInt(page, 10) || 1);
+
             try {
-                const response = await fetch('/api/search?wd=' + encodeURIComponent(query) + getApiParams());
+                const response = await fetch(
+                    '/api/search?wd=' + encodeURIComponent(query) + '&pg=' + encodeURIComponent(targetPage) + getApiParams()
+                );
                 const data = await response.json();
 
                 if (data.code === 400) {
                     showToast(data.msg || '搜索失败');
                     return;
                 }
+
+                lastSearchQuery = query;
+                currentPage = Number(data.page) || targetPage;
+                totalPages = Number(data.pagecount) || currentPage;
 
                 document.getElementById('searchArea').classList.remove('flex-1');
                 document.getElementById('searchArea').classList.add('mb-8');
@@ -322,6 +387,7 @@ const HTML_TEMPLATE = `
                 const resultsDiv = document.getElementById('results');
                 if (!list.length) {
                     resultsDiv.innerHTML = '<p class="text-gray-400 col-span-full text-center py-8">未找到相关视频</p>';
+                    renderPagination(currentPage, totalPages, Number(data.total) || 0, 0);
                     return;
                 }
 
@@ -347,6 +413,12 @@ const HTML_TEMPLATE = `
                         </div>
                     \`;
                 }).join('');
+
+                renderPagination(currentPage, totalPages, Number(data.total) || 0, list.length);
+
+                if (scrollTop) {
+                    document.getElementById('resultsArea').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
             } catch (error) {
                 showToast('搜索请求失败，请稍后重试');
             } finally {
@@ -603,7 +675,7 @@ const HTML_TEMPLATE = `
 
         document.getElementById('searchInput').addEventListener('keypress', function(e) {
             if (e.key === 'Enter') {
-                search();
+                search(1);
             }
         });
     </script>
@@ -838,12 +910,16 @@ async function handleRequest(request) {
 
     if (url.pathname === '/api/search') {
         const searchQuery = url.searchParams.get('wd') || '';
+        const page = Math.max(1, parseInt(url.searchParams.get('pg') || '1', 10) || 1);
         const source = url.searchParams.get('source') || 'ly';
         const siteConfig = API_SITES[source] || API_SITES.ly;
 
         try {
             const targetBase = customApi || siteConfig.api;
-            const apiUrl = buildVodApiUrl(targetBase, 'ac=list&wd=' + encodeURIComponent(searchQuery));
+            const apiUrl = buildVodApiUrl(
+                targetBase,
+                'ac=list&wd=' + encodeURIComponent(searchQuery) + '&pg=' + encodeURIComponent(page)
+            );
             if (!apiUrl) {
                 throw new Error('缺少接口地址');
             }
@@ -858,8 +934,30 @@ async function handleRequest(request) {
             if (!response.ok) {
                 throw new Error('API 请求失败');
             }
-            const data = await response.text();
-            return new Response(data, {
+            const rawText = await response.text();
+            let parsed;
+            try {
+                parsed = JSON.parse(rawText);
+            } catch (e) {
+                return new Response(rawText, {
+                    headers: {
+                        'Content-Type': 'application/json; charset=utf-8',
+                        'Access-Control-Allow-Origin': '*'
+                    }
+                });
+            }
+
+            const list = Array.isArray(parsed.list) ? parsed.list : [];
+            const normalizedPayload = {
+                ...parsed,
+                code: parsed.code ?? 1,
+                list,
+                page: Number(parsed.page) || page,
+                pagecount: Number(parsed.pagecount) || (list.length > 0 ? page : 1),
+                total: Number(parsed.total) || list.length
+            };
+
+            return new Response(JSON.stringify(normalizedPayload), {
                 headers: {
                     'Content-Type': 'application/json; charset=utf-8',
                     'Access-Control-Allow-Origin': '*'
@@ -870,7 +968,10 @@ async function handleRequest(request) {
                 JSON.stringify({
                     code: 400,
                     msg: '搜索服务暂时不可用，请稍后再试',
-                    list: []
+                    list: [],
+                    page,
+                    pagecount: 1,
+                    total: 0
                 }),
                 {
                     headers: {
