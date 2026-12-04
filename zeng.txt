@@ -82,8 +82,6 @@ lightlayer.net
 
 https://github.com/hq450/fancyss_history_package
 
-https://www.yszzq.com/ziyuan/api
-
 https://yfamilys.com
 
 https://hero-sms.com/cn
@@ -91,6 +89,14 @@ https://hero-sms.com/cn
 https://tonkiang.us
 
 https://music.gdstudio.xyz
+
+https://www.yszzq.com/ziyuan/api/
+
+https://lbapi9.com/api.php/provide/vod/
+
+https://91md.me/api.php/provide/vod/
+
+http://madouse.la/api.php/provide/vod/
 
 
 
