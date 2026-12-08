@@ -85,8 +85,6 @@ https://yfamilys.com
 
 https://lu.xintaifree.com
 
-https://hero-sms.com/cn
-
 https://tonkiang.us
 
 https://music.gdstudio.xyz
@@ -160,6 +158,8 @@ Hongguo：https://github.com/Sxuan-Coder/open-apex-drama/releases
 V2rayN：https://github.com/2dust/v2rayN/releases
 
 NekoBox：https://github.com/MatsuriDayo/NekoBoxForAndroid/releases
+
+Nagram：https://github.com/NextAlone/Nagram/releases
 
 
 
