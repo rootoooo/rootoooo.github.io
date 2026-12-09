@@ -139,6 +139,8 @@ SyncNext：https://github.haoss.eu.org/raw.githubusercontent.com/qoli/syncnext-a
 
 TVbox：https://github.haoss.eu.org/raw.githubusercontent.com/qist/tvbox/refs/heads/master/jsm.json
 
+Box：https://github.haoss.eu.org/raw.githubusercontent.com/cluntop/tvbox/refs/heads/main/aa.json
+
 TV：https://github.com/qfw66/xiugou-tv/releases
 
 Bibili TV：https://github.com/chinasoul/BT/releases
