@@ -141,7 +141,9 @@ TVbox：https://github.haoss.eu.org/raw.githubusercontent.com/qist/tvbox/refs/he
 
 TV：https://github.com/qfw66/xiugou-tv/releases
 
-Bibili TV：https://github.com/chinasoul/BT/releases
+BibiliTV：https://github.com/chinasoul/BT/releases
+
+Bibili：https://github.com/ScottSloan/Bili23-Downloader/releases
 
 Frpc：https://github.com/luckjiawei/frpc-desktop/releases
 
